@@ -1,0 +1,19 @@
+Info for my bank:
+
+============
+company/account name: WenZPerl BV
+email: info@wenzperl.nl
+currency: Euros
+bank account number (IBAN): NL93 RABO 0146 4621 73*bank's international BIC number: RABONL2U            [or RABONL2UXXX   (the latter if 11 characters are needed)]
+
+sender's Hancock Whitney account number: 0064095790
+================
+Notes:*BIC:  Also known as "Swift code", the international ID for the bank
+*Purpose of funds: Towards the formation of the Raku Foundation
+
+Company data:Bosstraat 15, NL-6101 NV Echt
+The Netherlands
+Email info@wenzperl.nl
+CoC 59473770
+IBAN: NL93 RABO 0146 4621 73
+VAT-nr: NL8535.09.803.B01
