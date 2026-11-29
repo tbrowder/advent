@@ -7,9 +7,13 @@ Another task required during Santa's finance department modernization was updati
 the checkwriting process to satisfy new legal requirements around
 the world to increase the security of financial transactions.
 In doing so, the financial department required a method to
-automate checkwriting for U.S.A. vendors (other countries
-have greatly reduced check usage and to use one is very
-expensive), thus the birth of the new Raku *Checkwriter* module.
+automate checkwriting for U.S.A. vendors,
+thus the birth of the new Raku *Checkwriter* module.
+
+NOTE: Other countries have greatly reduced check usage and to use one is very
+expensive, so only Letter size check paper is provided for. If
+other vendors need need other sizes they should file an issue 
+at <https://github.com/tbrowder/Checkwriter>.
 
 The first task was to design a check to be printed on the check paper stock. And
 that required selection of the paper which would be Letter sized and in two
@@ -18,25 +22,45 @@ formats:
     one check at the top of the page (for single check generation)
     three checks on the page (for bulk check generation)
 
-Two sources of suitable paper were found:
+Two sources of reasonably-priced suitable check paper were found:
+
+    1.
+    2.
 
 The elves tasked with the project started with the design of
-the checks in the book form as the design to be used for
-the Checkwriter system. The existing dimensions of the
-bank routing number, the Santa account number, and
-check number were used for the Checkwriter check design.
+the checks in the original check book form as the starting point of
+the design to be used for
+the *Checkwriter* system. The existing dimensions of the
+current bank-issued checks' bank routing number, the Santa 
+Claus baank account number, and
+check number were used for the *Checkwriter* check design.
 
 Fonts for the check's line of precise numerical data
-were investigated for automatic readind accuracy, and
+were investigated for automatic reading accuracy, and
 one suitable magnetic ink source was selected:
 
+    # 
+
 At the same time, non-magnetic ink was tested with
-the same font to be used for other printers used
-when necessary for one-off printing (or home use).
+the same font to be used for other printers 
+when necessary.
 
 The font selected was the free and open-source *??*
-available embedded with Checkwriter.
+which is now embedded with *Checkwriter*.
+
+The ultimate test was to see if a vendor could 
+successfully cash a check produced by *Checkwriter*
+without the use of magnetic ink.
+
+That was accomplished successfully 
+so the go/no-o test led to the other
+parts of the project: making it easily usable
+by other people or agencies.
+
+Given that the 
+
  
+    #
 
 # standard ending
 Epilogue
