@@ -39,7 +39,7 @@ check number were used for the *Checkwriter* check design.
 Fonts for the check's line of precise numerical data
 were investigated for automatic reading accuracy, and
 one suitable printer with magnetic ink source was selected
-from <https://renewableprinter.com>
+from <https://renewabletoner.com>
 
     Canon LBP122dw imageCLASS Check
     Printer with 1 RT 071 MICR Cartridge  $265.00
