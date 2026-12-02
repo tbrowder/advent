@@ -66,7 +66,7 @@ You can a copy of the sample check and register
 format produced for Santa Claus 
   [here](https://github.com/tbrowder/Checkwriter/SantaCheck.pdf)
  and 
-  [here](check-register.pdf)
+  [here](../check-register.pdf)
 
 
  
