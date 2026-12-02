@@ -56,13 +56,18 @@ which is now embedded with *Checkwriter*.
 The ultimate test was to see if a vendor could 
 successfully cash a check produced by *Checkwriter*
 without the use of magnetic ink.
-
-That was accomplished successfully 
+p
+That was accomplished successfully, 
 so the go/no-o test led to the other
 parts of the project: making it easily usable
 by other people or agencies.
 
-Given that the 
+You can a copy of the sample check and register
+format produced for Santa Claus 
+  [here](https://github.com/tbrowder/Checkwriter/blob/SantaCheck.pdf)
+ and 
+  [here](https://github.com/tbrowder/Checkwriter/blob/check-register.pdf)
+
 
  
     #
