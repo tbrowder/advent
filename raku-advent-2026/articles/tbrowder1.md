@@ -19,13 +19,13 @@ The first task was to design a check to be printed on the check paper stock. And
 that required selection of the paper which would be Letter sized and in two
 formats:
 
-    1. one check at the top of the page (for single check generation)
-    2. three checks on the page (for bulk check generation)
+1. one check at the top of the page (for single check generation)
+2. three checks on the page (for bulk check generation)
 
 Two sources of reasonably-priced suitable check paper were found:
 
-    1. [Office Depot](https://www.officedepot.com/)
-    2. [Check Depot](https://checkdepot.net/)
+1. [Office Depot](https://www.officedepot.com/)
+2. [Check Depot](https://checkdepot.net/)
 
 The elves tasked with the project started with the design of
 the checks in the original check book form as the starting point of
