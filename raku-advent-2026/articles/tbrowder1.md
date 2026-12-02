@@ -24,8 +24,8 @@ formats:
 
 Two sources of reasonably-priced suitable check paper were found:
 
-    1. Office Depot: (https://www.officedepot.com/)
-    2. Check Depot: (https://checkdepot.net/)
+    1. [Office Depot](https://www.officedepot.com/)
+    2. [Check Depot](https://checkdepot.net/)
 
 The elves tasked with the project started with the design of
 the checks in the original check book form as the starting point of
