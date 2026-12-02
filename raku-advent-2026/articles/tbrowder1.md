@@ -56,7 +56,7 @@ which is now embedded with *Checkwriter*.
 The ultimate test was to see if a vendor could 
 successfully cash a check produced by *Checkwriter*
 without the use of magnetic ink.
-p
+
 That was accomplished successfully, 
 so the go/no-o test led to the other
 parts of the project: making it easily usable
@@ -64,9 +64,9 @@ by other people or agencies.
 
 You can see a copy of the sample check and register
 format produced for Santa Claus 
-  [here](SantaCheck.pdf)
+  [here](https://github.com/Checkwriter/rerourced/pdfs/SantaCheck.pdf)
  and 
-  [here](check-register.pdf)
+  [here](https://github.com/Checkwriter/rerourced/pdfs/check-register.pdf)
 
 
  
