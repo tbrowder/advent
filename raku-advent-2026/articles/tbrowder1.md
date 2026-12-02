@@ -62,9 +62,9 @@ so the go/no-o test led to the other
 parts of the project: making it easily usable
 by other people or agencies.
 
-You can a copy of the sample check and register
+You can see a copy of the sample check and register
 format produced for Santa Claus 
-  [here](Checkwriter/SantaCheck.pdf)
+  [here](SantaCheck.pdf)
  and 
   [here](check-register.pdf)
 
