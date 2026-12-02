@@ -64,9 +64,9 @@ by other people or agencies.
 
 You can see a copy of the sample check and register
 format produced for Santa Claus 
-  [here](https://github.com/Checkwriter/rerourced/pdfs/SantaCheck.pdf)
+  [here](https://github.com/tbrowder/Checkwriter/rerourced/pdfs/SantaCheck.pdf)
  and 
-  [here](https://github.com/Checkwriter/rerourced/pdfs/check-register.pdf)
+  [here](https://github.com/tbrowder/Checkwriter/rerourced/pdfs/check-register.pdf)
 
 
  
