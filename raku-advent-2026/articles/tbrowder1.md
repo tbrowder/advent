@@ -72,9 +72,9 @@ correct information.
 
 You can see a copy of the sample check and register
 format produced for Santa Claus 
-  [here](https://137.184.26.101/SantaCheck.pdf)
+  [here](https://gbumc-directory.org/SantaCheck.pdf)
  and 
-  [here](https://137.184.26.101/check-register.pdf)
+  [here](https://gbumc-directory.org/check-register.pdf)
 
  
 # standard ending
