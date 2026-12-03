@@ -72,9 +72,9 @@ correct information.
 
 You can see a copy of the sample check and register
 format produced for Santa Claus 
-  [here](https://github.com/tbrowder/Checkwriter/resources/pdfs/SantaCheck.pdf)
+  [here](https://github.com/tbrowder.github.io/Checkwriter/resources/pdfs/SantaCheck.pdf)
  and 
-  [here](https://github.com/tbrowder/Checkwriter/resources/pdfs/check-register.pdf)
+  [here](https://github.com/tbrowder.github.io/Checkwriter/resources/pdfs/check-register.pdf)
 
  
 # standard ending
