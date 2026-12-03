@@ -50,8 +50,10 @@ At the same time, non-magnetic ink was tested with
 the same font to be used for other printers 
 when necessary.
 
-The font selected was the free and open-source *??*
-which is now embedded with *Checkwriter*.
+The font selected was the free and open-source Nimra-Regular.otf
+which is now embedded with *Checkwriter* along with a copy
+of the Open Font License (OFL) and a README from the 
+font creator. .
 
 The ultimate test was to see if a vendor could 
 successfully cash a check produced by *Checkwriter*
@@ -60,18 +62,21 @@ without the use of magnetic ink.
 That was accomplished successfully, 
 so the go/no-o test led to the other
 parts of the project: making it easily usable
-by other people or agencies.
+by other people or agencies. That is to be
+done by completion and publishing of the
+*Checkwriter* module. That will take a 
+little more effort to ensure complete
+safety of the user's private data
+during installation as well as
+correct information.
 
 You can see a copy of the sample check and register
 format produced for Santa Claus 
-  [here](https://github.com/tbrowder/Checkwriter/rerourced/pdfs/SantaCheck.pdf)
+  [here](https://github.com/tbrowder/Checkwriter/resources/pdfs/SantaCheck.pdf)
  and 
-  [here](https://github.com/tbrowder/Checkwriter/rerourced/pdfs/check-register.pdf)
-
+  [here](https://github.com/tbrowder/Checkwriter/resources/pdfs/check-register.pdf)
 
  
-    #
-
 # standard ending
 Epilogue
 --------
