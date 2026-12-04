@@ -9,6 +9,7 @@ the world to increase the security of financial transactions.
 In doing so, the department required a method to
 automate checkwriting for U.S.A. vendors,
 thus the birth of the new Raku *Checkwriter* module.
+(which can also be used by private individuals),
 
 NOTE: Other countries have greatly reduced check usage and to use one is very
 expensive, so only Letter size check paper is provided for. If
@@ -19,8 +20,8 @@ The first task was to design a check to be printed on the check paper stock. And
 that required selection of the paper which would be Letter sized and in two
 formats:
 
-1. one check at the top of the page (for single check generation)
-2. three checks on the page (for bulk check generation)
+1. One check at the top of the page (for single check generation)
+2. Yhree checks on the page (for bulk check generation)
 
 Two sources of reasonably-priced suitable check paper were found:
 
@@ -29,12 +30,11 @@ Two sources of reasonably-priced suitable check paper were found:
 
 The elves tasked with the project started with the design of
 the checks in the original check book form as the starting point of
-the design to be used for
-the *Checkwriter* system. The existing dimensions of the
-current bank-issued checks' bank routing number, the Santa 
-Claus baank account number, and
-check number were used for the *Checkwriter* check design.
-(Note all zeroes are shown in the sample check to prevent theft.)
+the design to be used for the *Checkwriter* system. The existing 
+dimensions of the current bank-issued checks' bank routing number, 
+the Santa Claus bank account number, and check number were used 
+for the *Checkwriter* check design.  (Note all zeroes are shown in 
+the sample check to prevent theft.)
 
 Fonts for the check's line of precise numerical data
 were investigated for automatic reading accuracy, and
@@ -50,8 +50,9 @@ At the same time, non-magnetic ink was tested with
 the same font to be used for other printers 
 when necessary.
 
-The font selected was the free and open-source *??*
-which is now embedded with *Checkwriter*.
+The font selected was the free and open-source 
+Nimra-Regular.otf which is now embedded with 
+*Checkwriter*.
 
 The ultimate test was to see if a vendor could 
 successfully cash a check produced by *Checkwriter*
@@ -64,15 +65,30 @@ by other people or agencies.
 
 You can see a copy of the sample check and register
 format produced for Santa Claus 
-  [here](https://github.com/tbrowder/Checkwriter/rerourced/pdfs/SantaCheck.pdf)
+  [here](SantaCheck.pdf)
  and 
-  [here](https://github.com/tbrowder/Checkwriter/rerourced/pdfs/check-register.pdf)
+  [here](check-register.pdf)
 
+The *Checkwriter* module can now produce single
+checks, but it is still under development. It
+will take some careful additions to do the 
+folowing:
 
- 
-    #
+1. Allow automated checkwriting with data coming
+from the accounting equipment.
+2. Allow automated data entry on the check
+registers.
 
-# standard ending
+Summary
+-------
+
+The *Checkwriter* module can be a very
+merry gift to those who have trouble
+writing clearly on very tiny personal
+checks. Pair it with a signature stamp
+and checkwriting becomes a pleasusre
+for oldr and young alike.
+
 Epilogue
 --------
 
