@@ -88,6 +88,9 @@ writing clearly on very tiny personal
 checks. Pair it with a signature stamp
 and checkwriting becomes a pleasusre
 for oldr and young alike.
+Interested users are encouraged
+to observe the ongoing development
+and file issues for fixes or improvements.
 
 Epilogue
 --------
