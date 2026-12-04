@@ -1,26 +1,41 @@
-Santa's Warning
-===============
+Santa's Checkwriter II
+======================
 
-**Forgetting Begginers
+**The Nitty Gritty**
+
+The *Checkwriter* system is
+working fine on one-off check
+creation but it needs to be
+finished into a usable product
+in the accounting process.
+
 
 Santa has been watching the Raku
 community since its Christmas release and he doesn't see a bright future for it.
 
-The ultimate test was to see if a vendor could 
-successfully cash a check produced by *Checkwriter*
-without the use of magnetic ink.
+The discussions on the \#raku IRC channel are very technical and don't
+seem to be concerned at all with standardizing such things as a minimal
+expected set of standard objects in a module as could be done
+if the community would encourage the use of App::Mi6 along with
+Mi6::Helper to make starting a module easy.
+Another shortcoming is the failure to encourage three-OS testing
+flags so users can tell if their OS is working with 
+with a module of interest.
 
-That was accomplished successfully 
-so the go/no-o test led to the other
-parts of the project: making it easily usable
-by other people or agencies.
+An effort should be made to periodically survey the various
+computer communities about interest in or knowledge of Raku.
 
-Given that the 
+Another problem is the very obtuse documentation of the Rakudoc
+version 2.
 
- 
-    #
+Raku should again be involved with Google's summer of code
+as well as other similar programs.
 
-# standard ending
+
+
+Summary
+-------
+
 Epilogue
 --------
 
